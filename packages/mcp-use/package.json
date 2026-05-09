@@ -134,7 +134,7 @@
     "winston-transport-browserconsole": "^1.0.5",
     "ws": "^8.18.2",
     "zod": "^3.25.48",
-    "zod-to-json-schema": "^3.24.6"
+    "zod-to-json-schema": "^3.25.2"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^4.13.2",
