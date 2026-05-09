@@ -82,7 +82,7 @@
     "react-syntax-highlighter": "^15.6.6",
     "sonner": "^2.0.7",
     "tailwind-merge": "^3.3.1",
-    "vite-express": "^0.21.1"
+    "vite-express": "^0.22.1"
   },
   "publishConfig": {
     "access": "public"
